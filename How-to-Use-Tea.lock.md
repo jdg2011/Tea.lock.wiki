@@ -1,0 +1,1 @@
+A wiki guide is coming soon! Until then, download the PDF version of the user guide in the latest release.
