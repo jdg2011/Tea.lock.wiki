@@ -19,7 +19,7 @@ This sheet is a hub for the Tea.lock project team. It contains a toolbox for res
 The final sheet, when activated, gathers information from the teacup and kettle and compiles it in a focused environment so you can monitor how Tea.lock reacts to various input. It is especially useful in testing and refining key hashes, if you are modifying your copy of Tea.lock.
 
 # using Tea.lock
-To begin using Tea.lock, download or make a copy of the source file (found here). You can choose between the .gsheet, .xlsx, and .ods formats. Each is slightly modified to accommodate the requirements of Google Sheets, Microsoft Excel, and LibreOffice Calc respectively.
+To begin using Tea.lock, download or make a copy of the source file ([found here](https://sites.google.com/view/tealock/latest-version)). You can choose between the .gsheet, .xlsx, and .ods formats. Each is slightly modified to accommodate the requirements of Google Sheets, Microsoft Excel, and LibreOffice Calc respectively.
 To use the Google Sheets version, open it and select from the top menu “File > Make a copy.” To use the .xlsx or .ods versions, download it and open it with the appropriate program.
 
 The original source files are protected so that if at any time your copy of Tea.lock is lost or broken, you may produce a fresh copy from the source.
