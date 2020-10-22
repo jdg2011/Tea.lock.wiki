@@ -1,4 +1,4 @@
-Tea.lock is a cryptography machine built in virtual spreadsheets. With a key in place, Tea.lock will change a line of text (called plaintext) of up to 100 characters into a 200-character line of code called ciphertext.
+Tea.lock is a cryptography machine built in spreadsheets. With a key in place, Tea.lock will change a line of text (called plaintext) of up to 100 characters into a 200-character line of code called ciphertext.
 
 You can copy and keep the ciphertext as a means of storing text securely. When you want to read the plaintext, Tea.lock will decrypt it again, but only if you have the key you used to encrypt it. You could also send the ciphertext to a friend, and if they have access to Tea.lock and your key, they can receive your message securely.
 
