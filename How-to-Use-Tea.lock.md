@@ -22,8 +22,6 @@ The final sheet, when activated, gathers information from the teacup and kettle 
 To begin using Tea.lock, download or make a copy of the source file ([found here](https://sites.google.com/view/tealock/latest-version)). You can choose between the .gsheet, .xlsx, and .ods formats. Each is slightly modified to accommodate the requirements of Google Sheets, Microsoft Excel, and LibreOffice Calc respectively.
 To use the Google Sheets version, open it and select from the top menu “File > Make a copy.” To use the .xlsx or .ods versions, download it and open it with the appropriate program.
 
-The original source files are protected so that if at any time your copy of Tea.lock is lost or broken, you may produce a fresh copy from the source.
-
 ### key entry
 Before you can encrypt or decrypt anything in Tea.lock you must have a valid key in the key entry.
 
@@ -45,21 +43,15 @@ Any keys not conforming to these guidelines will result in error messages or mal
 Whatever key you use, make sure your write it down somewhere safe so that you can access information you encrypt with it later. Keep in mind that keys are case-sensitive.
 
 ### encrypting text
-With a valid key in place, encrypting text is simple: highlight cell A10, type in the text you wish to encrypt, and hit enter.
+With a valid key in place, encrypting text is simple: highlight cell A10, type in the text you wish to encrypt, and hit enter. If you are pasting text in, make sure you use paste values only.
 
-If you are pasting text in, make sure you use paste values only.
+Note that Tea.lock can only encrypt up to 100 characters at a time. The character counter will warn you if you go over 100. If you ignore the counter, anything typed beyond the 100-character limit will be lost in the final output.
 
-Tea.lock can only encrypt up to 100 characters at a time. The character counter will warn you if you go over 100. If you ignore the counter, anything typed beyond the 100-character limit will be lost in the final output.
-
-After Tea.lock has processed the plaintext, the ciphertext will appear below in cell A11.
-
-You may then highlight the grey cell and copy the ciphertext to store wherever and however you like. You may want to attempt decrypting to ensure your copy of Tea.lock is functioning correctly.
+After Tea.lock has processed the plaintext, the ciphertext will appear below in cell A11. Highlight the grey cell and copy the ciphertext to store wherever and however you like. You may want to attempt decrypting to ensure your copy of Tea.lock is functioning correctly.
 
 ### decrypting text
 In order to successfully decrypt any ciphertext, Tea.lock must have the same key entered that was used to encrypt it.
 
-With the correct key in place, paste your ciphertext into cell A13. Again, make sure you paste values only.
-
-After Tea.lock has finished processing, the hidden plaintext will appear below in cell A14.
+With the correct key in place, paste your ciphertext into cell A13. Again, make sure you paste values only. After Tea.lock has finished processing, the hidden plaintext will appear below in cell A14.
 
 Congratulations! You have successfully decrypted ciphertext with Tea.lock.
